@@ -1,0 +1,8 @@
+{
+  "name": "horizon-coast",
+  "version": "49.8.0",
+  "private": true,
+  "description": "Horizon Coast game and room server",
+  "engines": { "node": ">=22 <25" },
+  "scripts": { "start": "node server.js", "test": "node --test smoke.test.js" }
+}
